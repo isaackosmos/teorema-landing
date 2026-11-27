@@ -194,6 +194,16 @@ export function SectionShell({
   );
 }
 
+/** Round icon button of the carousels (previous / next / enlarge). */
+export function controlButtonClass(dark: boolean) {
+  return cn(
+    "grid h-10 w-10 place-items-center rounded-full border transition disabled:pointer-events-none disabled:opacity-40",
+    dark
+      ? "border-white/25 text-white hover:bg-white/10"
+      : "border-gray-200 bg-white text-ink hover:border-brand hover:text-brand",
+  );
+}
+
 /** Square "01", "02", ... marker of a numbered list. `index` is zero-based. */
 export function NumberBadge({ index, className }: { index: number; className?: string }) {
   return (

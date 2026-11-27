@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 import { APP_UI } from "@/content/apps/shared";
 import type { PresentationSection, SectionTone } from "@/content/apps/types";
 import { Lightbox } from "./Lightbox";
-import { ActionButtons, Reveal, SectionShell } from "./primitives";
+import { ActionButtons, Reveal, SectionShell, controlButtonClass } from "./primitives";
 
 /**
  * Slide carousel of the commercial presentation (`#apresentacao`), with
@@ -23,12 +23,7 @@ export function AppPresentation({ content, tone }: { content: PresentationSectio
   const slide = content.slides[index];
   const counter = `${String(index + 1).padStart(2, "0")} / ${String(total).padStart(2, "0")}`;
 
-  const controlClass = cn(
-    "grid h-10 w-10 place-items-center rounded-full border transition",
-    dark
-      ? "border-white/25 text-white hover:bg-white/10"
-      : "border-gray-200 bg-white text-ink hover:border-brand hover:text-brand",
-  );
+  const controlClass = controlButtonClass(dark);
 
   return (
     <SectionShell

@@ -26,3 +26,13 @@
     @apply bg-surface-subtle text-ink font-sans antialiased;
   }
 }
+
+@layer utilities {
+  /* Horizontal carousels scroll by swipe/arrows; the bar itself is hidden. */
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
