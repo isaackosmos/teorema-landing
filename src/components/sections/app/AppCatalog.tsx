@@ -3,13 +3,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, ChevronRight, Star } from "lucide-react";
-import { motion } from "motion/react";
-import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Pill } from "@/components/ui/Pill";
 import { cn } from "@/lib/utils";
 import type { AppCatalogContent } from "@/content/apps/types";
-import { ActionButtons, linkProps, Reveal, SectionShell } from "./primitives";
+import { ActionButtons, HeroShell, linkProps, NumberBadge, Reveal, SectionShell } from "./primitives";
 
 /**
  * Sections of the /mobilidade catalog page: hero, the grid of app cards
@@ -21,34 +19,9 @@ export function CatalogHero({ content }: { content: AppCatalogContent["hero"] })
   const { breadcrumb, image } = content;
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-surface-tint to-white pb-16 pt-28 lg:pb-20 lg:pt-36">
-      <Container className="grid min-w-0 items-center gap-12 lg:grid-cols-2">
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          className="min-w-0"
-        >
-          <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-body-sm text-muted">
-            <a {...linkProps(breadcrumb.parent)} className="underline underline-offset-2 transition hover:text-brand">
-              {breadcrumb.parent.label}
-            </a>
-            <ChevronRight className="h-3.5 w-3.5" aria-hidden />
-            <span aria-current="page">{breadcrumb.current}</span>
-          </nav>
-          <h1 className="mt-4 text-balance font-heading text-h1 font-extrabold text-ink lg:text-h1-lg">
-            {content.headline}
-          </h1>
-          <p className="mt-5 max-w-xl text-body-lg text-muted">{content.subtitle}</p>
-          <ActionButtons actions={content.actions} className="mt-7" />
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.15 }}
-          className="mx-auto w-full min-w-0 max-w-xl overflow-hidden rounded-2xl shadow-elevated"
-        >
+    <HeroShell
+      media={
+        <div className="overflow-hidden rounded-2xl shadow-elevated">
           <Image
             src={image.src}
             alt={image.alt}
@@ -58,9 +31,22 @@ export function CatalogHero({ content }: { content: AppCatalogContent["hero"] })
             preload
             className="h-auto w-full"
           />
-        </motion.div>
-      </Container>
-    </section>
+        </div>
+      }
+    >
+      <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-body-sm text-muted">
+        <a {...linkProps(breadcrumb.parent)} className="underline underline-offset-2 transition hover:text-brand">
+          {breadcrumb.parent.label}
+        </a>
+        <ChevronRight className="h-3.5 w-3.5" aria-hidden />
+        <span aria-current="page">{breadcrumb.current}</span>
+      </nav>
+      <h1 className="mt-4 text-balance font-heading text-h1 font-extrabold text-ink lg:text-h1-lg">
+        {content.headline}
+      </h1>
+      <p className="mt-5 max-w-xl text-body-lg text-muted">{content.subtitle}</p>
+      <ActionButtons actions={content.actions} className="mt-7" />
+    </HeroShell>
   );
 }
 
@@ -118,9 +104,7 @@ export function CatalogSafeDownload({ content }: { content: AppCatalogContent["s
           <ol className="space-y-5">
             {content.steps.map((step, i) => (
               <li key={step.title} className="flex items-start gap-4">
-                <span className="grid h-9 w-9 shrink-0 place-items-center rounded-sm border border-brand-tint-border bg-white font-heading text-body-xs font-bold text-brand">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
+                <NumberBadge index={i} className="bg-white" />
                 <p className="min-w-0 text-body leading-relaxed text-muted">
                   <strong className="font-semibold text-ink">{step.title}</strong> {step.description}
                 </p>

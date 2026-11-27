@@ -56,6 +56,36 @@ export function RichText({
   );
 }
 
+/**
+ * Shell of a hero (app landing and catalog): gradient background, room
+ * for the fixed header, and two columns that fade up on load — the text
+ * (`children`) and the media beside it.
+ */
+export function HeroShell({ children, media }: { children: ReactNode; media: ReactNode }) {
+  return (
+    <section className="relative overflow-hidden bg-gradient-to-b from-surface-tint to-white pb-16 pt-28 lg:pb-20 lg:pt-36">
+      <Container className="grid min-w-0 items-center gap-12 lg:grid-cols-2">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+          className="min-w-0"
+        >
+          {children}
+        </motion.div>
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.15 }}
+          className="relative mx-auto w-full min-w-0 max-w-xl"
+        >
+          {media}
+        </motion.div>
+      </Container>
+    </section>
+  );
+}
+
 /** Fade-up entrance used by every app section. */
 export function Reveal({
   children,
@@ -161,6 +191,20 @@ export function SectionShell({
         {children}
       </Container>
     </section>
+  );
+}
+
+/** Square "01", "02", ... marker of a numbered list. `index` is zero-based. */
+export function NumberBadge({ index, className }: { index: number; className?: string }) {
+  return (
+    <span
+      className={cn(
+        "grid h-9 w-9 shrink-0 place-items-center rounded-sm border border-brand-tint-border bg-brand-tint font-heading text-body-xs font-bold text-brand",
+        className,
+      )}
+    >
+      {String(index + 1).padStart(2, "0")}
+    </span>
   );
 }
 

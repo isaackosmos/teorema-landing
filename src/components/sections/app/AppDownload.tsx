@@ -6,7 +6,7 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { PhoneFrame } from "@/components/ui/PhoneFrame";
 import { cn } from "@/lib/utils";
 import type { AppMeta, DownloadSection, SectionTone } from "@/content/apps/types";
-import { linkProps, NoteBox, Reveal, RichText, SectionShell } from "./primitives";
+import { linkProps, NoteBox, NumberBadge, Reveal, RichText, SectionShell } from "./primitives";
 import { StoreBadges } from "./StoreBadges";
 
 /**
@@ -65,9 +65,7 @@ export function AppDownload({
             <ol className="mt-6 space-y-4">
               {gettingStarted.steps.map((step, i) => (
                 <li key={step.title} className="flex items-start gap-4">
-                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-sm border border-brand-tint-border bg-brand-tint font-heading text-body-xs font-bold text-brand">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
+                  <NumberBadge index={i} />
                   <div className="min-w-0">
                     <div className="text-body font-bold leading-tight text-ink">{step.title}</div>
                     {step.description && (
