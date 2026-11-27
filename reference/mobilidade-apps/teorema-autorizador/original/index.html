@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#082e54" name="theme-color"/>
+<meta content="Teorema Autorizador: decisões mais ágeis no celular para solicitações comerciais, pedidos de compra, cotações, requisições e autorizações financeiras." name="description"/>
+<title>Teorema Autorizador | Landing Page Completa</title>
+<style>
+:root{--navy:#0b3058;--ink:#11273d;--muted:#5d748a;--blue:#1180c1;--teal:#16b0bc;--green:#82c921;--lime:#c8f063;--pale:#eef9fc;--line:#dbe8ef;--shadow:0 23px 63px rgba(8,52,80,.11);--r:22px}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:white;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}img{display:block;max-width:100%}.container{width:min(1180px,calc(100% - 48px));margin-inline:auto}.section{padding:92px 0}.bg-soft{background:#f4fafc}.eyebrow{display:flex;align-items:center;gap:10px;color:#3c781f;text-transform:uppercase;font-size:11px;font-weight:900;letter-spacing:.17em}.eyebrow::before{content:"";width:21px;height:3px;background:var(--green);border-radius:12px}.section-heading{max-width:820px;margin-bottom:34px}.section-heading h2{font-size:clamp(34px,4.5vw,53px);letter-spacing:-.053em;line-height:1.1;color:var(--navy);margin:15px 0}.section-heading p{font-size:16px;line-height:1.78;color:var(--muted);margin:0}.accent{color:#68aa12}.accent-blue{color:#1686ad}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid transparent;border-radius:13px;padding:15px 20px;min-height:51px;font-weight:800;font-size:13px;transition:.16s;line-height:1.25}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--navy);color:white;box-shadow:0 12px 30px #1145792e}.btn-primary:hover{background:#0a4b7d}.btn-outline{border-color:#bdd4e5;background:white;color:var(--navy)}.btn-green{background:var(--lime);color:#17380f}.btn-light{background:white;color:var(--navy)}.btn-text{padding-left:8px;padding-right:8px;color:#086b99;border-bottom:2px solid #85c730;border-radius:0}
+.header{z-index:40;position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(16px);border-bottom:1px solid #eaf0f5}.nav{min-height:77px;display:flex;gap:25px;align-items:center}.brand{width:201px;flex:none}.brand img{width:100%;height:auto;background:transparent}.nav-links{display:flex;margin-left:auto;align-items:center;gap:25px}.nav-links a{color:#4f6277;font-size:12.5px;font-weight:750}.nav-links a:hover{color:#0f88b5}.nav-links a.btn-primary{color:#fff}.nav-links a.btn-primary:hover{color:#fff}.nav-cta{margin-left:2px}.mobile-menu{display:none;padding:9px 12px;background:white;border:1px solid #d8e8f0;color:var(--navy);border-radius:10px;font-weight:800}
+.hero{background:radial-gradient(circle at 97% 10%,#d8f1f6 0,transparent 37%),linear-gradient(126deg,#ffffff 11%,#f6fbfd 56%,#e9f5f8);position:relative;overflow:hidden;padding:83px 0 91px}.hero:before{content:"";position:absolute;width:650px;height:650px;border:1px solid #d4eaf1;border-radius:50%;right:-270px;top:-290px;box-shadow:0 0 0 95px #d9edf029,0 0 0 185px #d9edf019;pointer-events:none}.hero-grid{display:grid;grid-template-columns:1fr .96fr;gap:52px;align-items:center}.hero h1{font-size:clamp(46px,5.8vw,74px);letter-spacing:-.066em;line-height:1.045;color:#092b50;margin:22px 0 22px;font-weight:900}.hero-lede{font-size:18px;color:#516a7e;line-height:1.75;margin:0 0 24px;max-width:600px}.hero-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.download-strip{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}.download-chip{display:inline-flex;align-items:center;gap:10px;padding:12px 15px;border:1px solid #d6e7f0;border-radius:16px;background:white;color:#0f365d;font-weight:800;font-size:13px;box-shadow:0 9px 25px rgba(17,60,97,.05)}.download-chip img{width:24px;height:24px;object-fit:contain}.download-chip small{display:block;color:#7a8fa1;font-size:10px;letter-spacing:.08em;text-transform:uppercase}.sub-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px}.sub-links a{font-size:14px;font-weight:800;color:#0a7aaa;text-decoration:underline;text-decoration-color:#95cf35;text-underline-offset:4px}
+.hero-pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:28px}.pill{padding:9px 12px;display:inline-flex;align-items:center;gap:8px;border-radius:40px;background:white;border:1px solid #dceaf2;font-weight:760;font-size:12px;color:#43647b}.pill::before{content:"✓";color:#73b817;font-weight:900}.hero-art{position:relative;min-height:540px}.hero-card-bg{position:absolute;inset:18px 34px 26px 36px;background:linear-gradient(165deg,rgba(6,35,66,.92),rgba(9,48,88,.86)),url("images/img-001_1333x1000.webp") center/cover no-repeat;border-radius:32px;box-shadow:0 28px 66px #0740632b;overflow:hidden}.hero-card-bg::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,29,54,.48),rgba(5,29,54,.12));}.hero-card-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 72% 12%,rgba(200,240,99,.12),transparent 28%),linear-gradient(180deg,transparent 45%,rgba(3,18,36,.32) 100%)}.hero-phones{position:absolute;inset:62px 78px 52px 70px;z-index:2}.phone{position:absolute;width:29%;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:0 14px 35px rgba(0,0,0,.20);background:#f6f8fb}.phone img{width:100%;height:100%;object-fit:cover}.phone.one{left:0;top:56px;transform:rotate(-7deg)}.phone.two{left:34%;top:6px;z-index:3}.phone.three{right:4px;top:56px;transform:rotate(7deg)}.hero-overlay{position:absolute;left:68px;bottom:54px;z-index:4;color:white;font-weight:800;font-size:15px}.hero-overlay small{display:block;color:#b9ee73;letter-spacing:.16em;font-size:10px;margin-bottom:7px}.hero-badge{position:absolute;right:22px;bottom:16px;z-index:4;background:white;border:1px solid #e3edf2;box-shadow:var(--shadow);padding:15px 18px;display:flex;gap:12px;align-items:center;border-radius:18px;max-width:278px}.hero-badge b{font-size:13px;color:var(--navy)}.hero-badge p{font-size:11px;line-height:1.4;margin:4px 0 0;color:#607588}.hero-badge .tick{width:43px;height:43px;flex:none;display:grid;place-items:center;background:#eff9e1;color:#65ae14;border-radius:15px}.hero-art:after{position:absolute;content:"";height:120px;width:5px;top:22%;right:6px;border-radius:9px;background:linear-gradient(#82c921,#02b1be)}
+.metrics{border-block:1px solid #eaf1f4;background:white}.metrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;padding:24px 0}.metric{display:flex;align-items:center;gap:16px;padding:10px 24px;border-left:1px solid var(--line)}.metric:first-child{border:0}.metric b{font-size:33px;color:#0b365e;font-weight:900;white-space:nowrap;letter-spacing:-.045em}.metric b span{color:#71b91d}.metric p{margin:0;max-width:220px;font-size:13px;color:#61798a;line-height:1.45;font-weight:700}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.feature{padding:26px 26px 31px;min-height:232px;position:relative;background:#f8fbfd;border:1px solid #e3edf3;border-radius:20px}.feature:after{position:absolute;bottom:0;left:0;background:var(--teal);height:3px;width:78px;content:""}.feature-mark{width:53px;height:53px;background:linear-gradient(135deg,#dbf4fb,#effadf);color:var(--blue);border-radius:15px;display:grid;place-items:center;font-weight:900;font-size:19px}.feature h3{color:#10365a;font-size:19px;margin:21px 0 10px;letter-spacing:-.022em}.feature p{font-size:13px;line-height:1.75;color:#64788a;margin:0}
+.story-grid{display:grid;grid-template-columns:.95fr 1.05fr;align-items:center;gap:65px}.story-picture{background:#ffffff;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #e4edf3;padding:18px}.story-picture>img{width:100%;height:auto;object-fit:contain;display:block}.story-copy h2{font-size:clamp(34px,3.6vw,50px);margin:16px 0;line-height:1.13;letter-spacing:-.048em;color:var(--navy)}.story-copy p{font-size:16px;color:#627b8c;line-height:1.86;margin:0 0 17px}.story-points{display:grid;gap:14px;margin-top:28px}.story-point{display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:start}.story-point .icon{width:42px;height:42px;background:white;border-radius:13px;border:1px solid #dce9f1;display:grid;place-items:center;color:#6ea518;font-weight:900}.story-point b{display:block;color:#17385a;margin-bottom:4px}.story-point span{display:block;color:#64788a;font-size:13px;line-height:1.65}
+.flow-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}.flow-card{padding:24px 21px;border:1px solid #dfedf3;border-radius:20px;background:white}.flow-card .number{font-size:29px;color:#abdde9;font-weight:900;letter-spacing:-.06em}.flow-card h3{margin:11px 0 8px;color:#113c61;font-size:17px;line-height:1.2}.flow-card p{margin:0;color:#697b8d;font-size:13px;line-height:1.67}
+.showcase-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.screen-card{background:white;border-radius:22px;border:1px solid #dfebf1;overflow:hidden;box-shadow:0 15px 38px rgba(17,55,88,.05)}.screen-card .visual{padding:18px 18px 0;background:linear-gradient(180deg,#eef7fb 0,#f7fbfd 100%)}.screen-card .visual img{width:100%;border-radius:20px 20px 0 0;box-shadow:0 12px 32px rgba(12,54,92,.09)}.screen-card .copy{padding:18px 20px 22px}.screen-card h3{margin:0 0 8px;color:#0d3358;font-size:18px}.screen-card p{margin:0;color:#64788a;font-size:13px;line-height:1.7}
+.deck{background:linear-gradient(180deg,#0a3158,#0e2545);color:white;overflow:hidden}.deck .section-heading h2,.deck .section-heading p{color:white}.deck-shell{border:1px solid rgba(255,255,255,.12);border-radius:26px;background:rgba(255,255,255,.05);padding:24px;backdrop-filter:blur(10px)}.deck-top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:18px}.deck-top b{letter-spacing:.16em;font-size:11px;text-transform:uppercase;color:#bde871}.deck-actions{display:flex;gap:10px;flex-wrap:wrap}.slide-viewport{position:relative;border-radius:20px;overflow:hidden;background:#eaf1f5;min-height:330px}.slide-frame{display:none}.slide-frame.active{display:block}.slide-frame img{width:100%;height:auto;display:block}.deck-controls{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:17px}.dots{display:flex;gap:8px;flex-wrap:wrap}.dot{width:11px;height:11px;border-radius:50%;border:0;background:#6a89a3;opacity:.55}.dot.active{opacity:1;background:#bbef62}.arrow-group{display:flex;gap:10px}.arrow-btn{border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:white;width:45px;height:45px;border-radius:50%;display:grid;place-items:center}.deck-note{font-size:13px;color:#d6e4f2;line-height:1.75;margin-top:15px}
+.doc-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:24px}.doc-card{padding:26px;border:1px solid #dfebf1;border-radius:24px;background:#fff;box-shadow:0 14px 44px rgba(14,57,88,.06)}.doc-card h3{margin:0 0 12px;color:#11345a;font-size:28px;line-height:1.15}.doc-card p{margin:0 0 20px;color:#60788b;line-height:1.8}.doc-stack{display:grid;gap:14px}.mini-link{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:16px 18px;border-radius:16px;background:#f5fafc;border:1px solid #e1edf3}.mini-link b{display:block;color:#0d3458;margin-bottom:3px}.mini-link span{display:block;color:#6a8291;font-size:12.5px;line-height:1.55}.store-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}.store-card{display:flex;align-items:center;gap:14px;padding:18px;border:1px solid #dce9f1;border-radius:18px;background:#f8fbfd}.store-card img{width:36px;height:36px;object-fit:contain}.store-card b{display:block;color:#113459;margin-bottom:4px}.store-card span{display:block;color:#708496;font-size:12px;line-height:1.45}.store-card.disabled{opacity:.72}
+.faq-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:42px}.faq-item{border-top:1px solid #deebf2;padding:20px 0}.faq-item:last-child{border-bottom:1px solid #deebf2}.faq-item summary{list-style:none;cursor:pointer;font-size:17px;color:#10375b;font-weight:800;display:flex;align-items:center;justify-content:space-between;gap:16px}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary::after{content:"+";font-size:25px;color:#7bbd20;line-height:1;flex:none}.faq-item[open] summary::after{content:"–"}.faq-item p{margin:12px 0 0;color:#64788a;line-height:1.78;font-size:14px}
+.cta{background:linear-gradient(120deg,#082f56 0,#0b3c6b 62%,#0c2849 100%);color:white;position:relative;overflow:hidden}.cta:after{content:"";position:absolute;width:480px;height:480px;border-radius:50%;right:-180px;top:-150px;border:1px solid rgba(255,255,255,.09);box-shadow:0 0 0 70px rgba(255,255,255,.03),0 0 0 140px rgba(255,255,255,.02)}.cta-grid{display:grid;grid-template-columns:1fr .86fr;align-items:center;gap:44px;position:relative;z-index:2}.cta h2{font-size:clamp(34px,4.2vw,54px);line-height:1.08;letter-spacing:-.055em;margin:16px 0}.cta p{color:#d6e4ef;line-height:1.84;font-size:16px;max-width:600px}.contact-panel{background:white;color:var(--ink);border-radius:24px;padding:26px 26px 22px;box-shadow:0 22px 60px rgba(0,0,0,.15)}.contact-panel h3{margin:0 0 10px;color:var(--navy);font-size:25px}.contact-line{padding:14px 0;border-top:1px solid #e6edf2}.contact-line:first-of-type{border-top:0}.contact-line b{display:block;color:#12365a;margin-bottom:3px}.contact-line a,.contact-line span{color:#657b8d;font-size:14px;line-height:1.6}
+.visit-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:22px}.visit-card,.visit-map{border-radius:24px;border:1px solid #dfecf2;background:white;box-shadow:0 15px 40px rgba(14,57,88,.05)}.visit-card{padding:29px}.visit-card h3{margin:16px 0 10px;font-size:29px;color:#12365a}.visit-card p{margin:0 0 14px;color:#60778a;line-height:1.9}.button-line{margin-top:18px}.visit-map{overflow:hidden;min-height:420px;position:relative}.visit-map iframe{width:100%;height:100%;border:0;display:block}.visit-overlay{position:absolute;left:18px;bottom:18px;max-width:320px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.94);border:1px solid #dde9f0;box-shadow:0 15px 40px rgba(14,57,88,.12)}.visit-overlay strong{display:block;color:#10365b;margin-bottom:4px}.visit-overlay span{display:block;color:#667d8f;font-size:13px;line-height:1.6}
+.footer{background:#081f39;color:#d8e5ef;padding:28px 0}.footer-row{display:flex;justify-content:space-between;gap:24px;align-items:flex-start}.footer img{width:200px;height:auto;background:transparent}.footer small{display:block;color:#9bb1c1;font-size:12px;line-height:1.75;margin-top:12px}.footer-links{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}.footer-links a{font-size:12.5px;color:#d8e5ef}
+.slide-modal{position:fixed;inset:0;background:rgba(6,18,32,.83);z-index:80;display:none;align-items:center;justify-content:center;padding:34px}.slide-modal.open{display:flex}.slide-modal img{max-width:min(100%,1200px);max-height:86vh;border-radius:18px;box-shadow:0 25px 70px rgba(0,0,0,.45)}.modal-close{position:absolute;top:18px;right:18px;background:white;border:0;border-radius:999px;padding:11px 16px;font-weight:800;color:#0d3459}.modal-bottom{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);padding:9px 15px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16);color:white;border-radius:999px;font-size:13px}
+@media (max-width:1024px){.hero-grid,.story-grid,.doc-grid,.faq-grid,.cta-grid,.visit-grid{grid-template-columns:1fr}.feature-grid{grid-template-columns:repeat(2,1fr)}.flow-grid{grid-template-columns:repeat(2,1fr)}.showcase-grid{grid-template-columns:repeat(2,1fr)}.store-grid{grid-template-columns:1fr 1fr}.hero-art{min-height:500px}.hero-card-bg{inset:10px 18px}.hero-phones{inset:50px 54px 54px 56px}.hero-badge{right:18px}}
+@media (max-width:820px){.nav{min-height:72px}.mobile-menu{display:block;margin-left:auto}.nav-links{display:none;position:absolute;left:20px;right:20px;top:72px;background:white;border:1px solid #dbe8ef;box-shadow:var(--shadow);padding:18px;border-radius:18px;flex-direction:column;align-items:flex-start}.nav-links.open{display:flex}.nav-links .btn-primary{width:100%;justify-content:center}.hero{padding:60px 0 72px}.hero-actions .btn,.download-strip a{width:100%}.store-grid{grid-template-columns:1fr}.metrics-grid{grid-template-columns:1fr}.metric{border-left:0;border-top:1px solid var(--line)}.metric:first-child{border-top:0}.feature-grid,.showcase-grid,.flow-grid{grid-template-columns:1fr}.hero-art{min-height:460px}.hero-phones{inset:56px 22px 78px 30px}.phone{width:34%}.phone.two{left:31%}.phone.three{right:2px}.hero-card-bg{border-radius:26px}.hero-overlay{left:30px;bottom:38px;right:34px}.hero-badge{position:static;margin-top:16px;max-width:none}.footer-row{flex-direction:column}.footer-links{justify-content:flex-start}.visit-map{min-height:320px}.visit-overlay{right:18px;left:18px;max-width:none}}
+
+/* Apenas a arte principal do Autorizador foi humanizada.
+   A imagem é auto-contida, sem depender de arquivos externos. */
+.hero-humanized { min-height:0; width:100%; display:block; position:relative; overflow:visible; }
+.hero-humanized .hero-humanized-image { display:block; width:100%; height:auto; object-fit:contain; border-radius:29px; box-shadow:0 24px 54px rgba(14,55,79,.13); }
+.hero-humanized:after { display:none; }
+@media(max-width:1024px) { .hero-humanized { min-height:0; } }
+@media(max-width:820px) { .hero-humanized { min-height:0; } .hero-humanized .hero-humanized-image { border-radius:22px; } }
+</style>
+</head>
+<body>
+<header class="header">
+<div class="container nav">
+<a aria-label="Teorema Sistemas" class="brand" href="#topo"><img alt="Teorema Sistemas, logo sem fundo" src="images/img-002_387x83.png"/></a>
+<button aria-controls="navlinks" aria-expanded="false" class="mobile-menu" id="menubtn" type="button">Menu</button>
+<nav aria-label="Navegação principal" class="nav-links" id="navlinks">
+<a href="#recursos">Recursos</a>
+<a href="#funcionamento">Como funciona</a>
+<a href="#telas">Telas</a>
+<a href="#apresentacao">Apresentação</a>
+<a href="#materiais">Materiais</a>
+<a href="#contato">Contato</a>
+<a class="btn btn-primary nav-cta" href="https://teorema.inf.br/contato/" rel="noopener" target="_blank">Solicitar demonstração ↗</a>
+</nav>
+</div>
+</header>
+<main id="topo">
+<section class="hero">
+<div class="container hero-grid">
+<div>
+<div class="eyebrow">Teorema Sistemas · Mobilidade corporativa</div>
+<h1>O gestor decide.<br/><span class="accent">A operação continua.</span></h1>
+<p class="hero-lede">Com o <strong>Teorema Autorizador</strong>, as solicitações chegam ao celular com contexto para análise. O decisor consulta detalhes, compara informações e aprova ou reprova o processo com agilidade.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="https://teorema.inf.br/contato/" rel="noopener" target="_blank">Solicitar demonstração ↗</a>
+<a class="btn btn-outline" href="#apresentacao">Conheça a ferramenta</a>
+</div>
+<div class="download-strip">
+<a class="download-chip" href="https://play.google.com/store/apps/details?id=br.inf.teorema.autorizador5" rel="noopener" target="_blank"><img alt="Google Play" src="images/img-003_60x70.png"/><span><small>Baixar aplicativo</small>Disponível no Google Play</span></a>
+<a href="https://apps.apple.com/br/app/teorema-autorizador/id6838466691" target="_blank" rel="noopener noreferrer" class="download-chip"><img alt="App Store" src="images/img-004_62x70.png"/><span><small>Versão iPhone</small>Disponível na App Store</span></a>
+</div>
+<div class="sub-links">
+<a href="https://teorema.inf.br/blog/liberacao-remota-autorizador/" rel="noopener" target="_blank">Ler artigo no blog</a>
+<a href="#materiais">Ver materiais do Autorizador</a>
+</div>
+<div class="hero-pills">
+<span class="pill">Solicitações comerciais</span>
+<span class="pill">Pedidos de compra</span>
+<span class="pill">Cotações</span>
+<span class="pill">Requisições</span>
+<span class="pill">Financeiro</span>
+</div>
+</div>
+<div class="hero-art hero-humanized">
+<img alt="Gestor em uma cafeteria ao ar livre analisando uma solicitação no celular, com a interface de aprovação do Teorema Autorizador em destaque" class="hero-humanized-image" src="images/img-005_766x702.webp"/>
+</div>
+</div>
+</section>
+<section class="metrics"><div class="container metrics-grid">
+<div class="metric"><b>05<span>+</span></b><p>frentes de aprovação reunidas em um só aplicativo.</p></div>
+<div class="metric"><b>01</b><p>fluxo contínuo entre análise, decisão e registro no sistema.</p></div>
+<div class="metric"><b>ERP</b><p>apoio ao processo com dados de contexto para o gestor decidir.</p></div>
+</div></section>
+<section class="section" id="recursos"><div class="container">
+<div class="section-heading"><div class="eyebrow">Recursos do aplicativo</div><h2>Mais <span class="accent">agilidade</span> para aprovar sem perder o contexto.</h2><p>O Teorema Autorizador foi pensado para apoiar decisões do dia a dia, aproximando o processo de aprovação das informações que realmente importam.</p></div>
+<div class="feature-grid">
+<article class="feature"><div class="feature-mark">01</div><h3>Solicitações em um só lugar</h3><p>Centralize solicitações comerciais, pedidos de compra, cotações, requisições e autorizações financeiras em uma mesma rotina de consulta.</p></article>
+<article class="feature"><div class="feature-mark">02</div><h3>Análise com contexto</h3><p>Visualize mensagens, valores, itens, observações e limites antes de aprovar ou reprovar cada solicitação.</p></article>
+<article class="feature"><div class="feature-mark">03</div><h3>Decisão imediata</h3><p>Responda ao processo no próprio celular, reduzindo esperas e ajudando a operação a seguir com mais fluidez.</p></article>
+<article class="feature"><div class="feature-mark">04</div><h3>Consulta por filtros</h3><p>Pesquise documentos, aplique filtros e priorize as análises conforme empresa, valor, data ou situação.</p></article>
+<article class="feature"><div class="feature-mark">05</div><h3>Financeiro na rotina</h3><p>Acompanhe autorizações e títulos de borderô com visão resumida dos dados financeiros e decisão rápida.</p></article>
+<article class="feature"><div class="feature-mark">06</div><h3>Primeiro acesso guiado</h3><p>O app orienta a identificação da empresa, configuração do servidor, credenciais de acesso e cadastro do aparelho.</p></article>
+</div>
+</div></section>
+<section class="section bg-soft" id="funcionamento"><div class="container">
+<div class="section-heading"><div class="eyebrow">Fluxo de uso</div><h2>Da solicitação ao registro, um <span class="accent-blue">caminho claro</span> para a decisão.</h2><p>O Teorema Autorizador organiza o processo em etapas simples, ajudando o responsável a analisar e responder com segurança.</p></div>
+<div class="flow-grid">
+<article class="flow-card"><span class="number">01</span><h3>Solicitação</h3><p>O processo é enviado ao ERP e disponibilizado ao autorizador com as informações essenciais para consulta.</p></article>
+<article class="flow-card"><span class="number">02</span><h3>Consulta</h3><p>O usuário localiza o documento, acessa os detalhes e entende rapidamente o contexto da solicitação.</p></article>
+<article class="flow-card"><span class="number">03</span><h3>Conferência</h3><p>Valores, itens, observações, fornecedor, solicitante e limites podem ser verificados antes da resposta.</p></article>
+<article class="flow-card"><span class="number">04</span><h3>Decisão</h3><p>A aprovação ou reprovação ocorre no aplicativo, no momento em que a análise estiver concluída.</p></article>
+<article class="flow-card"><span class="number">05</span><h3>Registro</h3><p>A resposta fica registrada no fluxo do sistema, ajudando a operação a seguir com mais organização e controle.</p></article>
+</div>
+</div></section>
+<section class="section"><div class="container story-grid">
+<div class="story-picture"><img alt="Visão geral do fluxo do Teorema Autorizador sem cortes" src="images/img-006_1334x750.webp"/></div>
+<div class="story-copy">
+<div class="eyebrow">Visão geral do processo</div>
+<h2>Uma ferramenta para decidir com <span class="accent">informação organizada.</span></h2>
+<p>O aplicativo foi desenhado para reduzir a distância entre o que precisa ser aprovado e quem precisa decidir. Em poucos toques, o autorizador consulta dados, observa exceções e devolve uma resposta ao processo.</p>
+<div class="story-points">
+<div class="story-point"><div class="icon">✓</div><div><b>Mais clareza</b><span>Os principais dados ficam concentrados em uma única jornada de consulta.</span></div></div>
+<div class="story-point"><div class="icon">✓</div><div><b>Mais velocidade</b><span>A decisão pode acontecer no celular, sem depender de uma rotina fixa no computador.</span></div></div>
+<div class="story-point"><div class="icon">✓</div><div><b>Mais controle</b><span>Pedidos, cotações, requisições e financeiro seguem o mesmo padrão de acompanhamento.</span></div></div>
+</div>
+</div>
+</div></section>
+<section class="section bg-soft" id="telas"><div class="container">
+<div class="section-heading"><div class="eyebrow">Telas do aplicativo</div><h2>Etapas que mostram o Autorizador <span class="accent">em uso.</span></h2><p>Seleção de telas para evidenciar o primeiro acesso, filtros, análise e decisão no cotidiano do aplicativo.</p></div>
+<div class="showcase-grid">
+<article class="screen-card"><div class="visual"><img alt="Configuração do servidor no primeiro acesso do Teorema Autorizador" src="images/img-007_420x894.webp"/></div><div class="copy"><h3>Primeiro acesso</h3><p>Identificação da empresa, configuração do servidor e preparação inicial do ambiente do usuário.</p></div></article>
+<article class="screen-card"><div class="visual"><img alt="Lista de pedidos de compra no Teorema Autorizador" src="images/img-008_415x900.webp"/></div><div class="copy"><h3>Pedidos pendentes</h3><p>Lista de pedidos com busca e ações rápidas para o autorizador localizar o que precisa de decisão.</p></div></article>
+<article class="screen-card"><div class="visual"><img alt="Tela de filtros dos pedidos de compra no Teorema Autorizador" src="images/img-009_415x900.webp"/></div><div class="copy"><h3>Consulta por filtros</h3><p>Opções para refinar a visualização e priorizar documentos conforme a necessidade da análise.</p></div></article>
+<article class="screen-card"><div class="visual"><img alt="Tela de análise de solicitação no Teorema Autorizador" src="images/img-010_415x900.webp"/></div><div class="copy"><h3>Análise da solicitação</h3><p>Mensagem, detalhes e ações de reprovação ou autorização organizados na mesma tela.</p></div></article>
+<article class="screen-card"><div class="visual"><img alt="Detalhes completos de pedido de compra no Teorema Autorizador" src="images/img-011_415x900.webp"/></div><div class="copy"><h3>Dados do pedido</h3><p>Visão geral, itens e limites ajudam o responsável a decidir com base nas informações do ERP.</p></div></article>
+<article class="screen-card"><div class="visual"><img alt="Requisição de compra aberta no Teorema Autorizador" src="images/img-012_415x900.webp"/></div><div class="copy"><h3>Requisições</h3><p>Consulta detalhada das requisições para que a aprovação seja feita com mais contexto.</p></div></article>
+<article class="screen-card"><div class="visual"><img alt="Tela de autorizador financeiro no Teorema Autorizador" src="images/img-013_415x900.webp"/></div><div class="copy"><h3>Financeiro</h3><p>Visualização de autorizações e borderôs com acesso ágil aos títulos e aos valores envolvidos.</p></div></article>
+<article class="screen-card"><div class="visual"><img alt="Detalhes de título de borderô no Teorema Autorizador" src="images/img-014_415x900.webp"/></div><div class="copy"><h3>Títulos de borderô</h3><p>Aprovação até o último título, com conferência antes da decisão final no processo financeiro.</p></div></article>
+</div>
+</div></section>
+<section class="section deck" id="apresentacao"><div class="container">
+<div class="section-heading"><div class="eyebrow" style="color:#bfe96c">Apresentação oficial</div><h2>Conheça o aplicativo com uma <span class="accent">apresentação pronta para uso.</span></h2><p>O mesmo padrão visual utilizado nas apresentações do OT e do Uptime, agora adaptado ao Teorema Autorizador.</p></div>
+<div class="deck-shell">
+<div class="deck-top">
+<div><b>Slide atual</b><div id="deck-number-top" style="font-size:22px;font-weight:900;margin-top:4px">01 / 14</div></div>
+<div class="deck-actions">
+<a class="btn btn-light" data-download-file="apresentacao" download="Apresentacao_Teorema_Autorizador_Padrao_OT_Uptime.pdf" href="#materiais">Baixar apresentação</a>
+<button class="btn btn-green" id="zoom-slide" type="button">Ampliar slide</button>
+</div>
+</div>
+<div class="slide-viewport" id="slide-viewport" tabindex="0"><figure class="slide-frame active" data-slide="0"><img alt="Teorema Autorizador: página 1 da apresentação oficial" loading="eager" src="images/img-015_1172x659.webp"/></figure>
+<figure class="slide-frame" data-slide="1"><img alt="Teorema Autorizador: página 2 da apresentação oficial" loading="lazy" src="images/img-016_1172x659.webp"/></figure>
+<figure class="slide-frame" data-slide="2"><img alt="Teorema Autorizador: página 3 da apresentação oficial" loading="lazy" src="images/img-017_1172x659.webp"/></figure>
+<figure class="slide-frame" data-slide="3"><img alt="Teorema Autorizador: página 4 da apresentação oficial" loading="lazy" src="images/img-018_1172x659.webp"/></figure>
+<figure class="slide-frame" data-slide="4"><img alt="Teorema Autorizador: página 5 da apresentação oficial" loading="lazy" src="images/img-019_1172x659.webp"/></figure>
+<figure class="slide-frame" data-slide="5"><img alt="Teorema Autorizador: página 6 da apresentação oficial" loading="lazy" src="images/img-020_1172x659.webp"/></figure>
+<figure class="slide-frame" data-slide="6"><img alt="Teorema Autorizador: página 7 da apresentação oficial" loading="lazy" src="images/img-021_1172x659.webp"/></figure>
+<figure class="slide-frame" data-slide="7"><img alt="Teorema Autorizador: página 8 da apresentação oficial" loading="lazy" src="images/img-022_1172x659.webp"/></figure>
+<figure class="slide-frame" data-slide="8"><img alt="Teorema Autorizador: página 9 da apresentação oficial" loading="lazy" src="images/img-023_1172x659.webp"/></figure>
+<figure class="slide-frame" data-slide="9"><img alt="Teorema Autorizador: página 10 da apresentação oficial" loading="lazy" src="images/img-024_1172x659.webp"/></figure>
+<figure class="slide-frame" data-slide="10"><img alt="Teorema Autorizador: página 11 da apresentação oficial" loading="lazy" src="images/img-025_1172x659.webp"/></figure>
+<figure class="slide-frame" data-slide="11"><img alt="Teorema Autorizador: página 12 da apresentação oficial" loading="lazy" src="images/img-026_1172x659.webp"/></figure>
+<figure class="slide-frame" data-slide="12"><img alt="Teorema Autorizador: página 13 da apresentação oficial" loading="lazy" src="images/img-027_1172x659.webp"/></figure>
+<figure class="slide-frame" data-slide="13"><img alt="Teorema Autorizador: página 14 da apresentação oficial" loading="lazy" src="images/img-028_1172x659.webp"/></figure></div>
+<div class="deck-controls">
+<div class="arrow-group"><button aria-label="Slide anterior" class="arrow-btn" id="prev-slide" type="button">←</button><button aria-label="Próximo slide" class="arrow-btn" id="next-slide" type="button">→</button></div>
+<div class="dots"><button aria-label="Ir para a página 1" class="dot active" data-goto="0" type="button"></button><button aria-label="Ir para a página 2" class="dot" data-goto="1" type="button"></button><button aria-label="Ir para a página 3" class="dot" data-goto="2" type="button"></button><button aria-label="Ir para a página 4" class="dot" data-goto="3" type="button"></button><button aria-label="Ir para a página 5" class="dot" data-goto="4" type="button"></button><button aria-label="Ir para a página 6" class="dot" data-goto="5" type="button"></button><button aria-label="Ir para a página 7" class="dot" data-goto="6" type="button"></button><button aria-label="Ir para a página 8" class="dot" data-goto="7" type="button"></button><button aria-label="Ir para a página 9" class="dot" data-goto="8" type="button"></button><button aria-label="Ir para a página 10" class="dot" data-goto="9" type="button"></button><button aria-label="Ir para a página 11" class="dot" data-goto="10" type="button"></button><button aria-label="Ir para a página 12" class="dot" data-goto="11" type="button"></button><button aria-label="Ir para a página 13" class="dot" data-goto="12" type="button"></button><button aria-label="Ir para a página 14" class="dot" data-goto="13" type="button"></button></div>
+<div id="slide-caption" style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#cfe4f7;font-weight:800">01 / 14 · Apresentação operacional</div>
+</div>
+<div class="deck-note">A apresentação evidencia o que é o Teorema Autorizador, para que serve e como o processo acontece do primeiro acesso até a decisão registrada.</div>
+</div>
+</div></section>
+<section class="section" id="materiais"><div class="container doc-grid">
+<div class="doc-card">
+<div class="eyebrow">Materiais e downloads</div>
+<h3>Links de apoio para apresentar, baixar e compartilhar.</h3>
+<p>Disponibilize o Teorema Autorizador com apresentação pronta, manual operacional, acesso ao aplicativo Android e um artigo comercial para aprofundar a solução.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primary" data-download-file="apresentacao" download="Apresentacao_Teorema_Autorizador_Padrao_OT_Uptime.pdf" href="#materiais">Baixar apresentação</a><a class="btn btn-outline" data-download-file="manual" download="Manual_Teorema_Autorizador.pdf" href="#materiais">Baixar manual operacional</a></div>
+<div class="store-grid">
+<a class="store-card" href="https://play.google.com/store/apps/details?id=br.inf.teorema.autorizador5" rel="noopener" target="_blank"><img alt="Google Play" src="images/img-003_60x70.png"/><div><b>Baixar no Google Play</b><span>Aplicativo oficial do Teorema Autorizador para Android.</span></div></a>
+<a href="https://apps.apple.com/br/app/teorema-autorizador/id6838466691" target="_blank" rel="noopener noreferrer" class="store-card"><img alt="App Store" src="images/img-004_62x70.png"/><div><b>Baixar na App Store</b><span>Aplicativo Teorema Autorizador para iPhone.</span></div></a>
+</div>
+</div>
+<div class="doc-stack">
+<a class="mini-link" data-download-file="apresentacao" download="Apresentacao_Teorema_Autorizador_Padrao_OT_Uptime.pdf" href="#materiais"><div><b>Apresentação Teorema Autorizador</b><span>PDF com 14 páginas, estrutura visual alinhada ao padrão aprovado para os demais aplicativos.</span></div><span>↗</span></a>
+<a class="mini-link" data-download-file="manual" download="Manual_Teorema_Autorizador.pdf" href="#materiais"><div><b>Manual operacional do aplicativo</b><span>Material técnico com telas, etapas de acesso, filtros, análise e decisão dentro do fluxo.</span></div><span>↗</span></a>
+<a class="mini-link" href="https://play.google.com/store/apps/details?id=br.inf.teorema.autorizador5" rel="noopener" target="_blank"><div><b>Link do aplicativo para Android</b><span>Acesso direto à página do Teorema Autorizador na Google Play.</span></div><span>↗</span></a>
+<a class="mini-link" href="https://teorema.inf.br/blog/liberacao-remota-autorizador/" rel="noopener" target="_blank"><div><b>Artigo no blog Teorema</b><span>Conteúdo de apoio para divulgação comercial e aprofundamento da solução.</span></div><span>↗</span></a>
+</div>
+</div></section>
+<section class="section bg-soft" id="duvidas"><div class="container faq-grid">
+<div class="section-heading"><div class="eyebrow">Perguntas frequentes</div><h2>O Autorizador merece <span class="accent">respostas claras.</span></h2><p>Informações rápidas para entender o app e posicionar a solução com consistência.</p></div>
+<div>
+<details class="faq-item"><summary>Para que serve o Teorema Autorizador?</summary><p>O aplicativo apoia a análise e a decisão de processos enviados pelo ERP, permitindo aprovar ou reprovar solicitações diretamente no celular.</p></details>
+<details class="faq-item"><summary>Quais tipos de processo o aplicativo atende?</summary><p>Solicitações comerciais, pedidos de compra, cotações, requisições de compra e autorizações financeiras, incluindo títulos de borderô.</p></details>
+<details class="faq-item"><summary>Como acontece o primeiro acesso?</summary><p>O usuário informa a empresa, configura o servidor, entra com as credenciais e conclui o cadastro do aparelho para começar a utilizar o app.</p></details>
+<details class="faq-item"><summary>Como faço para baixar o aplicativo?</summary><p>O link para Android está disponível nesta landing page e leva direto à página oficial do aplicativo no Google Play. Para iPhone, utilize o botão da App Store disponível nesta página.</p></details>
+<details class="faq-item"><summary>É possível analisar os detalhes antes de decidir?</summary><p>Sim. O app apresenta informações de contexto, itens, observações, valores, limites e mensagens para apoiar a decisão.</p></details>
+<details class="faq-item"><summary>Existe material pronto para apresentação?</summary><p>Sim. Nesta página você pode baixar a apresentação em PDF, o manual operacional e acessar o artigo do blog da Teorema.</p></details>
+</div>
+</div></section>
+<section class="section cta" id="contato"><div class="container cta-grid">
+<div><div class="eyebrow" style="color:#c9ef9b">Fale com a Teorema Sistemas</div><h2>Mais contexto para decidir.<br/><span style="color:#b9ef62">Mais controle para a operação.</span></h2><p>Conheça o Teorema Autorizador e veja como a rotina de aprovações pode ganhar mobilidade, clareza e agilidade no dia a dia da empresa.</p><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px"><a class="btn btn-green" href="https://teorema.inf.br/contato/" rel="noopener" target="_blank">Agende uma demonstração ↗</a><a class="btn btn-outline" href="https://teorema.inf.br/blog/liberacao-remota-autorizador/" rel="noopener" target="_blank">Ler artigo no blog ↗</a></div></div>
+<div class="contact-panel"><h3>Estamos prontos para atender</h3><div class="contact-line"><b>(42) 3035-4030</b><a href="tel:+554230354030">Telefone comercial</a></div><div class="contact-line"><b>suporte@teorema.inf.br</b><a href="mailto:suporte@teorema.inf.br">E-mail de suporte</a></div><div class="contact-line"><b>Guarapuava · Paraná</b><span>Rua Frei Caneca, 1713 · Santana · CEP 85070-170</span></div><a class="btn btn-primary" href="https://teorema.inf.br/contato/" rel="noopener" style="width:100%;margin-top:22px" target="_blank">Abrir formulário de contato ↗</a></div></div></section>
+<section class="section" id="visite"><div class="container"><div class="section-heading"><div class="eyebrow">Sede principal · Guarapuava/PR</div><h2>Visite nossa <span class="accent">unidade.</span></h2><p>O mapa abaixo já aponta diretamente para a localização da Teorema Sistemas em Guarapuava.</p></div><div class="visit-grid"><div class="visit-card"><div class="eyebrow">Teorema Sistemas</div><h3>Nosso endereço</h3><p>Rua Frei Caneca, 1713<br/>Santana · Guarapuava/PR<br/>CEP 85070-170</p><p><strong>Telefone:</strong> (42) 3035-4030</p><p><strong>E-mail:</strong> suporte@teorema.inf.br</p><a class="btn btn-primary button-line" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Frei%20Caneca%201713%20Guarapuava%20PR" rel="noopener" target="_blank">Como chegar ↗</a></div><div class="visit-map"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua%20Frei%20Caneca%201713%2C%20Santana%2C%20Guarapuava%20PR&amp;z=16&amp;output=embed" title="Mapa da Teorema Sistemas em Guarapuava"></iframe><div class="visit-overlay"><strong>Teorema Sistemas</strong><span>Rua Frei Caneca, 1713 · Santana · Guarapuava/PR</span></div></div></div></div></section>
+</main>
+<footer class="footer"><div class="container footer-row"><div><img alt="Teorema Sistemas, logo sem fundo" src="images/img-029_387x83.png"/><small>Teorema Autorizador · Aprovações corporativas com contexto, análise e decisão no celular.</small></div><div><nav aria-label="Links de rodapé" class="footer-links"><a href="#recursos">Recursos</a><a href="#funcionamento">Como funciona</a><a href="#telas">Telas</a><a href="#apresentacao">Apresentação</a><a href="#materiais">Materiais</a><a href="https://teorema.inf.br/contato/" rel="noopener" target="_blank">Contato</a></nav><small style="text-align:right;margin-top:19px">© 2026 Teorema Sistemas · (42) 3035-4030</small></div></div></footer>
+<div aria-hidden="true" aria-label="Slide ampliado" aria-modal="true" class="slide-modal" id="slide-modal" role="dialog"><button class="modal-close" id="close-modal" type="button">Fechar ×</button><img alt="Slide ampliado da apresentação" id="modal-image" src=""/><div class="modal-bottom" id="modal-count">01 / 14</div></div>
+<script>
+(function(){
+const menu=document.getElementById('menubtn');const nav=document.getElementById('navlinks');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',open?'true':'false')});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+const slides=Array.from(document.querySelectorAll('.slide-frame'));const dots=Array.from(document.querySelectorAll('.dot'));const count=document.getElementById('slide-caption');const counterTop=document.getElementById('deck-number-top');const prev=document.getElementById('prev-slide');const next=document.getElementById('next-slide');const modal=document.getElementById('slide-modal');const modalImage=document.getElementById('modal-image');let current=0;
+function renderSlide(i){current=Math.min(slides.length-1,Math.max(0,i));slides.forEach((x,j)=>x.classList.toggle('active',j===current));dots.forEach((x,j)=>x.classList.toggle('active',j===current));const s=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');count.textContent=s+' · Apresentação operacional';counterTop.textContent=s;prev.disabled=current===0;next.disabled=current===slides.length-1;if(modal.classList.contains('open')){modalImage.src=slides[current].querySelector('img').src;document.getElementById('modal-count').textContent=s}}
+prev.addEventListener('click',()=>renderSlide(current-1));next.addEventListener('click',()=>renderSlide(current+1));dots.forEach((x,j)=>x.addEventListener('click',()=>renderSlide(j)));document.getElementById('slide-viewport').addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();renderSlide(current-1)}if(e.key==='ArrowRight'){e.preventDefault();renderSlide(current+1)}});
+function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');modalImage.removeAttribute('src')};document.getElementById('zoom-slide').addEventListener('click',()=>{modalImage.src=slides[current].querySelector('img').src;modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.getElementById('modal-count').textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0')});document.getElementById('close-modal').addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closeModal();if(modal.classList.contains('open')&&(e.key==='ArrowRight'||e.key==='ArrowLeft'))renderSlide(current+(e.key==='ArrowRight'?1:-1))});
+renderSlide(0);
+})();
+</script>
+<script id="embedded-pdf-apresentacao" type="application/octet-stream">/*pdf:../../../../public/mobilidade/teorema-autorizador/apresentacao.pdf*/</script><script id="embedded-pdf-manual" type="application/octet-stream">/*pdf:../../../../public/mobilidade/teorema-autorizador/manual.pdf*/</script><script>
+(function(){
+  const names = {apresentacao:'Apresentacao_Teorema_Autorizador.pdf',manual:'Manual_Teorema_Autorizador.pdf'};
+  let generated = {};
+  document.querySelectorAll('[data-download-file]').forEach(link => {
+    link.addEventListener('click', (event)=>{
+      event.preventDefault();
+      const key = link.getAttribute('data-download-file');
+      try {
+        if (!generated[key]) {
+          const el = document.getElementById('embedded-pdf-'+key);
+          const bin = atob(el.textContent.trim());
+          const bytes = new Uint8Array(bin.length);
+          for(let i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
+          generated[key] = URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
+        }
+        const anchor = document.createElement('a');
+        anchor.href = generated[key];
+        anchor.download = names[key];
+        document.body.appendChild(anchor);
+        anchor.click();
+        anchor.remove();
+      } catch(e){
+        alert('Não foi possível preparar o PDF. Abra o HTML no Chrome ou Edge e tente novamente.');
+      }
+    });
+  });
+})();
+</script></body>
+</html>

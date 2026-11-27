@@ -145,3 +145,56 @@ that section.
    product worth listing, replace that redirect with a real portfolio
    index — don't just repoint it at whichever product was added most
    recently.
+
+## App landings (Mobilidade Apps)
+
+The mobile-app landings are a **second family of pages**, separate from the
+ERP landings above: their own schema, their own sections, one dynamic route.
+Nothing in this family touches `ProductContent`, the ERP sections or
+`/vendor-praxis`. The full specification is
+[`docs/MOBILIDADE-APPS.md`](MOBILIDADE-APPS.md); marketing's source material
+is in `reference/mobilidade-apps/` (reference only, not build input).
+
+```
+/content/apps/types.ts            AppLandingContent + AppCatalogContent — schema of this family
+/content/apps/shared.ts           Teorema contact data, shared assets, UI strings
+/content/apps/<slug>.ts           one content file per app (plain data only)
+/content/apps/catalog.ts          content of the /mobilidade catalog
+/content/apps/index.ts            registry: slug → lazy import of the content file
+/components/sections/app/*.tsx    sections of this family, shared by every app
+/app/mobilidade/page.tsx          catalog (+ MobilidadeCatalogView.tsx)
+/app/mobilidade/[slug]/page.tsx   one static page per app (+ AppLandingView.tsx)
+/public/mobilidade/<slug>/        PDFs, video and img/ per app; _shared/ for common assets
+```
+
+How it differs from the ERP family — these are deliberate exceptions to the
+rules above, and apply **only** here:
+
+- **One dynamic route, not a folder per app.** `[slug]/page.tsx` uses
+  `generateStaticParams` + `dynamicParams = false`, so exactly the slugs in
+  `APP_SLUGS` exist. The slugs are fixed: the institutional site links to
+  them.
+- **Content is serializable and crosses the server→client boundary.** Icons
+  are names (`AppIconName`), resolved to Lucide components in
+  `components/sections/app/icons.ts`. The server page loads one app's
+  content through the registry and passes it to the client view as a prop,
+  so a page never bundles the other apps' content. Content files must stay
+  plain data: no JSX, no functions, no component imports.
+- **Section order is data.** A page is `hero` + `sections[]` + `footer`, and
+  `sections` is rendered in array order by `AppSectionRenderer` (the only
+  switch on `type`). Follow the order of marketing's page for each app;
+  never branch a component on the slug.
+- **The copy belongs to marketing.** Text, links, alts and section lists come
+  from `reference/mobilidade-apps/<slug>/content.md` + `links.json` and are
+  not reworded. Open questions are marked `TODO revisar com marketing` in the
+  content files.
+- **Reused from the ERP family, unmodified:** `Header`,
+  `WhatsAppFloatingButton` and the `ui/` primitives. `ui/PhoneFrame` was
+  added for this family (a plain frame for real app screenshots). No design
+  token was added.
+
+**Adding an app:** add the slug to `APP_SLUGS` in `content/apps/types.ts` and
+a loader in `content/apps/index.ts` (the `Record<AppSlug, …>` type fails
+until both exist), create `content/apps/<slug>.ts` using `teorema-op.ts` as
+the model, put optimised WebP images in `public/mobilidade/<slug>/img/`, and
+add a card to `content/apps/catalog.ts`. Nothing else changes.

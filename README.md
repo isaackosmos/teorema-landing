@@ -8,8 +8,31 @@ Atalhos por produto:
 |---|---|
 | V3ndor Praxis (ERP) | https://teorema-landing.vercel.app/vendor-praxis |
 
-A raiz (`/`) hoje só redireciona para `/vendor-praxis`, que é o único
-produto publicado.
+A raiz (`/`) hoje só redireciona para `/vendor-praxis`.
+
+### Mobilidade Apps
+
+Landing pages dos aplicativos móveis da Teorema. São estas as URLs que o
+menu "Mobilidade Apps" do site institucional deve apontar — os slugs são
+fixos.
+
+| Página | Link |
+|---|---|
+| Catálogo Mobilidade Apps | https://teorema-landing.vercel.app/mobilidade |
+| Teorema OP | https://teorema-landing.vercel.app/mobilidade/teorema-op |
+| Teorema OT | https://teorema-landing.vercel.app/mobilidade/teorema-ot |
+| Teorema Inventário | https://teorema-landing.vercel.app/mobilidade/teorema-inventario |
+| Teorema Service | https://teorema-landing.vercel.app/mobilidade/teorema-service |
+| Teorema Uptime | https://teorema-landing.vercel.app/mobilidade/teorema-uptime |
+| Teorema Consulta Preços | https://teorema-landing.vercel.app/mobilidade/teorema-consulta-precos |
+| Teorema Autorizador | https://teorema-landing.vercel.app/mobilidade/teorema-autorizador |
+| Teorema Printer | https://teorema-landing.vercel.app/mobilidade/teorema-printer |
+| V3ndor (app de vendas) | https://teorema-landing.vercel.app/mobilidade/v3ndor |
+
+Manual e apresentação de cada app ficam em
+`/mobilidade/<slug>/manual.pdf` e `/mobilidade/<slug>/apresentacao.pdf`
+(o Printer não tem manual em PDF). A especificação dessa família de páginas
+está em [`docs/MOBILIDADE-APPS.md`](docs/MOBILIDADE-APPS.md).
 
 ## O que é este repositório
 
