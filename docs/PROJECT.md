@@ -140,11 +140,10 @@ that section.
    product genuinely needs a section variant that doesn't exist yet, add
    it as a new prop/variant with a safe default in the shared component —
    never branch shared component logic on a specific product's identity.
-5. The root route (`/`) currently redirects to `/vendor-praxis` as a
-   placeholder since it's the only product. Once there's more than one
-   product worth listing, replace that redirect with a real portfolio
-   index — don't just repoint it at whichever product was added most
-   recently.
+5. The root route (`/`) redirects to the `/mobilidade` catalog, the only
+   index page this repo has. Once the ERP products should be listed too,
+   replace that redirect with a real portfolio index — don't just repoint
+   it at whichever product was added most recently.
 
 ## App landings (Mobilidade Apps)
 

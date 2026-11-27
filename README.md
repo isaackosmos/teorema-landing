@@ -8,7 +8,7 @@ Atalhos por produto:
 |---|---|
 | V3ndor Praxis (ERP) | https://teorema-landing.vercel.app/vendor-praxis |
 
-A raiz (`/`) hoje só redireciona para `/vendor-praxis`.
+A raiz (`/`) hoje só redireciona para o catálogo `/mobilidade`.
 
 ### Mobilidade Apps
 
