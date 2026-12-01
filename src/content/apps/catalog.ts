@@ -176,7 +176,7 @@ const content: AppCatalogContent = {
     storeCard: {
       store: "Google Play",
       badge: "Aplicativo oficial",
-      logo: { src: `${IMG}/v3ndor-logo.webp`, alt: "Logo oficial V3ndor", width: 332, height: 82 },
+      logo: { src: `${IMG}/v3ndor-logo.webp`, alt: "Logo oficial V3ndor", width: 1554, height: 388 },
       developer: "Desenvolvedor: Teorema Sistemas",
       // TODO revisar com marketing: a nota "5/5" está no cartão ilustrativo do catálogo
       // original; confirmar se corresponde à avaliação real do V3ndor na Google Play.

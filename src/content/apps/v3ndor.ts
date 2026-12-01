@@ -51,7 +51,7 @@ const content: AppLandingContent = {
       "Com o V3ndor, a equipe comercial organiza visitas, consulta informações de clientes, produtos e preços e registra pedidos em campo, com integração à gestão da empresa.",
     ogImage: hero,
     // The original header and footer use the V3ndor logo instead of Teorema's.
-    logo: { src: `${IMG}/logo.webp`, alt: "V3ndor", width: 332, height: 82 },
+    logo: { src: `${IMG}/logo.webp`, alt: "V3ndor", width: 1554, height: 388 },
     stores: {
       googlePlay: "https://play.google.com/store/apps/details?id=br.inf.teorema.vendor.vendor",
       appStore: "https://apps.apple.com/br/app/teorema-vendor/id6451153440",

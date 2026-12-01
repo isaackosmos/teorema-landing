@@ -81,8 +81,8 @@ const content: AppLandingContent = {
     brandMark: {
       src: `${IMG}/v3ndor-logo.webp`,
       alt: "V3ndor, plataforma integrada ao Teorema Printer",
-      width: 211,
-      height: 64,
+      width: 1554,
+      height: 388,
     },
     floatingNote: {
       eyebrow: "Tela real do aplicativo",
