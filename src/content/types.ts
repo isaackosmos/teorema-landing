@@ -326,15 +326,18 @@ export interface EvolutionContent {
 /**
  * Floating plan card that follows the visitor down the page. Expanded over
  * the hero on wide screens, collapsed to a small pill once the visitor
- * scrolls (or on small screens); the pill reopens it. Optional — omit it
- * until a plan and its price are published.
+ * scrolls (or on small screens); the pill reopens it. Optional. Shows either
+ * a `price` or, when prices aren't published, a `headline` in its place.
  */
 export interface PlanWidgetContent {
-  /** Plan name pill, e.g. "PLANO INTERMEDIÁRIO". */
+  /** Pill above the headline/price, e.g. "PLANOS FLEXÍVEIS". */
   badge: string;
+  /** Two-line headline used instead of a price; `highlight` renders in brand blue. */
+  headline?: { text: string; highlight: string };
   /** Optional line above the price (e.g. "A partir de"). */
   pricePrefix?: string;
-  price: string;
+  /** Omit when prices aren't published — give a `headline` instead. */
+  price?: string;
   priceSuffix?: string;
   note?: string;
   listTitle: string;
@@ -342,7 +345,10 @@ export interface PlanWidgetContent {
   /** Pitch in the navy panel; `highlight` renders in light blue. */
   pitch: { prefix: string; highlight: string; suffix: string };
   pitchSubtext?: string;
-  cta: CtaLink & { sublabel?: string };
+  /** Button at the foot of the navy panel. */
+  cta?: CtaLink & { sublabel?: string };
+  /** Italic closing line at the foot of the navy panel (e.g. "Procure seu agente autorizado"). */
+  pitchFootnote?: string;
   /** Accessible labels for the open/close controls. */
   labels: { open: string; close: string };
 }

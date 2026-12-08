@@ -97,7 +97,8 @@ app/portal. `ProductEvolution` assumes the product replaces an earlier,
 narrower Teorema solution (a before/after story). `Testimonials` needs
 real customer quotes — don't ship it with fabricated ones. `PlanWidget`
 is a floating plan card (auto-open over the hero on xl, a pill elsewhere)
-and needs a real, approved price — don't ship it with a placeholder. A product
+and shows either a real, approved price or — when prices aren't published —
+a `headline` in its place; don't ship it with a placeholder price. A product
 without one of these should omit that field from its content file
 (the type marks each optional) rather than rendering the section with
 fabricated content.

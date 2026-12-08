@@ -26,7 +26,7 @@ function PlanCard({
   content: PlanWidgetContent;
   onClose: () => void;
 }) {
-  const { cta } = content;
+  const { cta, headline } = content;
 
   return (
     <div className="relative grid overflow-hidden rounded-xl bg-white md:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
@@ -43,17 +43,31 @@ function PlanCard({
 
       <div className="p-5">
         <Image src={meta.logo.src} alt={meta.logo.alt} width={480} height={160} className="h-9 w-auto" />
-        <span className="mt-3 inline-flex rounded-full border border-accent/30 bg-accent/10 px-2.5 py-1 text-[10.5px] font-bold tracking-wide text-accent-ink">
+        <span className="mt-3 flex w-fit rounded-full border border-accent-soft-border bg-accent-soft px-3 py-1 text-[11px] font-bold tracking-wide text-accent-ink">
           {content.badge}
         </span>
-        {content.pricePrefix && <div className="mt-2.5 text-[11px] text-muted">{content.pricePrefix}</div>}
-        <div className={cn("flex flex-wrap items-baseline gap-x-1.5", content.pricePrefix ? "mt-0.5" : "mt-2.5")}>
-          <span className="whitespace-nowrap font-heading text-[26px] font-bold leading-none text-brand">{content.price}</span>
-          {content.priceSuffix && <span className="text-[13px] text-muted">{content.priceSuffix}</span>}
-        </div>
-        {content.note && <p className="mt-2 text-[11px] leading-snug text-muted">{content.note}</p>}
+        {headline && (
+          <>
+            <p className="mt-3 font-heading text-[22px] font-extrabold leading-[1.1] tracking-tight text-ink">
+              {headline.text}
+              <span className="block text-brand">{headline.highlight}</span>
+            </p>
+            <div className="mt-3 h-1 w-12 rounded-full bg-accent-strong" />
+          </>
+        )}
+        {content.price && (
+          <>
+            {content.pricePrefix && <div className="mt-2.5 text-[11px] text-muted">{content.pricePrefix}</div>}
+            <div className={cn("flex flex-wrap items-baseline gap-x-1.5", content.pricePrefix ? "mt-0.5" : "mt-2.5")}>
+              <span className="whitespace-nowrap font-heading text-[26px] font-bold leading-none text-brand">{content.price}</span>
+              {content.priceSuffix && <span className="text-[13px] text-muted">{content.priceSuffix}</span>}
+            </div>
+          </>
+        )}
+        {content.note && <p className="mt-2 text-[11.5px] leading-snug text-muted">{content.note}</p>}
 
-        <div className="my-3 h-px bg-gray-100" />
+        {/* The headline brings its own rule; a price needs one below it. */}
+        <div className={cn("my-3", !headline && "h-px bg-gray-100")} />
 
         <p className="text-[12px] font-bold leading-snug text-ink">{content.listTitle}</p>
         <ul className="mt-2 space-y-1">
@@ -74,7 +88,7 @@ function PlanCard({
           <span className="text-brand-light">{content.pitch.highlight}</span>
           {content.pitch.suffix}
         </p>
-        <div className="relative z-10 mt-3 h-1 w-8 rounded-full bg-brand-light" />
+        <div className="relative z-10 mt-3 h-1 w-16 rounded-full bg-gradient-to-r from-brand-light to-accent" />
         {content.pitchSubtext && (
           <p className="relative z-10 mt-3 text-[12px] leading-snug text-white/75">{content.pitchSubtext}</p>
         )}
@@ -99,11 +113,20 @@ function PlanCard({
           <path d="M194 14 L168 22 L187 42 Z" fill="currentColor" />
         </svg>
 
+        {content.pitchFootnote && (
+          <p className="relative z-10 mt-auto border-l-2 border-accent whitespace-nowrap pl-2.5 font-heading text-[12px] italic text-white/90">
+            {content.pitchFootnote}
+          </p>
+        )}
+        {cta && (
         <a
           href={cta.href}
           target={cta.external ? "_blank" : undefined}
           rel={cta.external ? "noopener noreferrer" : undefined}
-          className="group relative z-10 mt-auto flex items-center gap-2.5 whitespace-nowrap rounded-full bg-white py-2.5 pl-3.5 pr-4 text-ink shadow-elevated ring-2 ring-brand/30 transition hover:ring-brand"
+          className={cn(
+            "group relative z-10 flex items-center gap-2.5 whitespace-nowrap rounded-full bg-white py-2.5 pl-3.5 pr-4 text-ink shadow-elevated ring-2 ring-brand/30 transition hover:ring-brand",
+            content.pitchFootnote ? "mt-3" : "mt-auto",
+          )}
         >
           <MousePointerClick className="h-6 w-6 shrink-0 text-brand" />
           <span className="flex flex-col leading-tight">
@@ -111,6 +134,7 @@ function PlanCard({
             {cta.sublabel && <span className="text-[10.5px] text-muted">{cta.sublabel}</span>}
           </span>
         </a>
+        )}
       </div>
     </div>
   );
@@ -210,7 +234,9 @@ export function PlanWidget({ meta, content }: { meta: SiteMeta; content: PlanWid
             <span className="flex flex-col leading-tight">
               <span className="text-[10px] font-bold tracking-wide text-accent-mint">{content.badge}</span>
               <span className="whitespace-nowrap text-[13px] font-semibold">
-                {[content.pricePrefix, content.price, content.priceSuffix].filter(Boolean).join(" ")}
+                {content.price
+                  ? [content.pricePrefix, content.price, content.priceSuffix].filter(Boolean).join(" ")
+                  : content.headline && `${content.headline.text} ${content.headline.highlight}`}
               </span>
             </span>
             <ChevronUp className="h-4 w-4 text-white/80" />

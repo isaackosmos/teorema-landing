@@ -317,10 +317,10 @@ const vendorPraxis: ProductContent = {
   },
 
   planWidget: {
-    badge: "PLANOS A PARTIR DE",
-    price: "R$ 122,00",
-    priceSuffix: "mensais",
-    note: "Sem fidelização e com o suporte que sua empresa merece.",
+    // Sem preço publicado: o card mostra o headline no lugar do valor.
+    badge: "PLANOS FLEXÍVEIS",
+    headline: { text: "ERP completo.", highlight: "Preço acessível." },
+    note: "Consulte o plano ideal para sua empresa.",
     listTitle: "Desfrute de um ERP completo, não apenas um emissor de notas.",
     items: [
       "Plataforma 100% web",
@@ -334,13 +334,14 @@ const vendorPraxis: ProductContent = {
     ],
     pitch: { prefix: "Venha para o ", highlight: "V3ndor Praxis", suffix: " e amplie as possibilidades da sua gestão." },
     pitchSubtext: "ERP completo para a rotina da sua empresa.",
+    pitchFootnote: "Procure seu agente autorizado",
     cta: {
       label: "Contrate agora",
       sublabel: "Clique e contrate",
       href: "https://wa.me/554230354030?text=Olá!%20Quero%20contratar%20o%20V3ndor%20Praxis.",
       external: true,
     },
-    labels: { open: "Ver plano", close: "Fechar plano" },
+    labels: { open: "Ver planos", close: "Fechar planos" },
   },
 
   whatsappButton: {
