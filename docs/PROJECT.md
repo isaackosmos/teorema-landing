@@ -198,3 +198,31 @@ a loader in `content/apps/index.ts` (the `Record<AppSlug, …>` type fails
 until both exist), create `content/apps/<slug>.ts` using `teorema-op.ts` as
 the model, put optimised WebP images in `public/mobilidade/<slug>/img/`, and
 add a card to `content/apps/catalog.ts`. Nothing else changes.
+
+## Solution landings (Soluções Teorema)
+
+The ERP-solution landings (`/solucoes/<slug>`) and their catalog
+(`/solucoes`) are a **third set of pages that reuses the app family above**
+rather than adding a schema of its own: a solution landing has the same
+shape as an app landing, minus the store downloads. The full specification
+is [`docs/SOLUCOES.md`](SOLUCOES.md); marketing's source material is in
+`reference/solucoes/`.
+
+```
+/content/solucoes/types.ts        SOLUTION_SLUGS; SolutionLandingContent (= AppLandingContent); SolutionCatalogContent
+/content/solucoes/<slug>.ts       one content file per solution (plain data; model: crm.ts)
+/content/solucoes/catalog.ts      content of the /solucoes catalog
+/content/solucoes/index.ts        registry: slug → lazy import of the content file
+/components/sections/app/SolutionCatalog.tsx   catalog hero (mosaic) + card grid
+/app/solucoes/page.tsx            catalog (+ SolucoesCatalogView.tsx)
+/app/solucoes/[slug]/page.tsx     one static page per solution, rendered by app/mobilidade/[slug]/AppLandingView
+/public/solucoes/<slug>/          PDF, video and img/ per solution; _cards/ for catalog card pictures
+```
+
+Every rule of the app family applies (dynamic route with fixed slugs,
+serializable content, section order as data, copy belongs to marketing).
+The only shared-code changes were making `AppMeta.stores` optional and
+widening `AppMeta.slug` to `AppSlug | SolutionSlug`; app pages render
+exactly as before. A catalog card can lead to one of our landings, to an
+external page, or nowhere yet ("Em breve"): that is the `target` of each
+entry in `content/solucoes/catalog.ts`.

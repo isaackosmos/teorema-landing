@@ -16,6 +16,7 @@ export function StoreBadges({
   className,
 }: {
   badges: StoreBadge[];
+  /** Undefined on pages without an app: then only badges with their own `href` render. */
   stores: AppMeta["stores"];
   /** `stack` makes each badge a full-width row (download cards). */
   layout?: "row" | "stack";
@@ -24,7 +25,7 @@ export function StoreBadges({
   return (
     <div className={cn("flex gap-3", layout === "row" ? "flex-wrap" : "flex-col", className)}>
       {badges.map((badge) => {
-        const href = badge.href ?? stores[badge.store];
+        const href = badge.href ?? stores?.[badge.store];
         if (!href) return null;
         const store = STORES[badge.store];
         return (

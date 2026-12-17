@@ -10,7 +10,8 @@ import type { AppLandingContent } from "@/content/apps/types";
 import type { SiteMeta } from "@/content/types";
 
 /**
- * Composition of an app landing (/mobilidade/<slug>): Header → hero →
+ * Composition of an app landing (/mobilidade/<slug>) — and of a solution
+ * landing (/solucoes/<slug>), which has the same shape: Header → hero →
  * the content's sections, in the order the content lists them → footer →
  * floating WhatsApp button.
  *

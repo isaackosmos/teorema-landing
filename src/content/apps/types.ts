@@ -11,7 +11,11 @@
  * `reference/mobilidade-apps/<slug>/content.md`.
  *
  * Spec: docs/MOBILIDADE-APPS.md. Reference content file: `teorema-op.ts`.
+ *
+ * The /solucoes landings (src/content/solucoes/) reuse this schema as is.
  */
+
+import type { SolutionSlug } from "@/content/solucoes/types";
 
 export const APP_SLUGS = [
   "teorema-op",
@@ -105,7 +109,8 @@ export interface TitledItem {
 }
 
 export interface AppMeta {
-  slug: AppSlug;
+  /** An app slug, or a solution slug when the page is a /solucoes landing. */
+  slug: AppSlug | SolutionSlug;
   /** Short product name, e.g. "Teorema OP". */
   name: string;
   /** `<title>` of the original marketing page. */
@@ -116,7 +121,8 @@ export interface AppMeta {
   ogImage: AppImage;
   /** Header/footer logo. Defaults to the Teorema logo in `_shared/`. */
   logo?: AppImage;
-  stores: { googlePlay: string; appStore?: string };
+  /** Omit on pages without an app to download (the /solucoes landings). */
+  stores?: { googlePlay: string; appStore?: string };
   /** Floating WhatsApp button target. Defaults to the shared wa.me link. */
   whatsappLink?: string;
 }
@@ -209,6 +215,11 @@ export interface StepsSection extends SectionBase {
 export interface ScreensSection extends SectionBase {
   type: "screens";
   items: (TitledItem & { image: AppImage })[];
+  /**
+   * "phone" (default) wraps each screen in a phone frame; "window" shows
+   * wider desktop screenshots in a plain rounded card instead.
+   */
+  frame?: "phone" | "window";
   note?: string;
 }
 

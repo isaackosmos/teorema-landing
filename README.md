@@ -34,6 +34,31 @@ Manual e apresentação de cada app ficam em
 (o Printer não tem manual em PDF). A especificação dessa família de páginas
 está em [`docs/MOBILIDADE-APPS.md`](docs/MOBILIDADE-APPS.md).
 
+### Soluções Teorema
+
+Landing pages das soluções do ERP, que a K13 linka nos cards de
+`teorema.inf.br/produtos-e-solucoes/`. Os slugs são fixos. As imagens dos
+cards estão em `public/solucoes/_cards/<slug>.webp`.
+
+| Página | Link |
+|---|---|
+| Catálogo Soluções Teorema | https://apps.teorema.inf.br/solucoes |
+| Análise Cadastral | https://apps.teorema.inf.br/solucoes/analise-cadastral |
+| CIOT FF Digital | https://apps.teorema.inf.br/solucoes/ciot-ff-digital |
+| Compras | https://apps.teorema.inf.br/solucoes/compras |
+| Conciliador de Cartões | https://apps.teorema.inf.br/solucoes/conciliador-cartoes |
+| Consulta Placas | https://apps.teorema.inf.br/solucoes/consulta-placas |
+| CRM | https://apps.teorema.inf.br/solucoes/crm |
+| Gestão de Pessoal | https://apps.teorema.inf.br/solucoes/gestao-pessoal |
+| Open Finance | https://apps.teorema.inf.br/solucoes/open-finance |
+| Portal do Contador | https://apps.teorema.inf.br/solucoes/portal-do-contador |
+| Romaneio | https://apps.teorema.inf.br/solucoes/romaneio |
+
+Dash Comissões, Plataforma Dash e V3ndor Praxis apontam para páginas que já
+existem fora daqui, e o V3ndor aparece como "Em breve". A apresentação de cada
+solução fica em `/solucoes/<slug>/apresentacao.pdf`. A especificação está em
+[`docs/SOLUCOES.md`](docs/SOLUCOES.md).
+
 ## O que é este repositório
 
 Um único projeto Next.js que hospeda **várias landing pages de produtos

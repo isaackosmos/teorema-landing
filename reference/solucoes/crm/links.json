@@ -1,0 +1,27 @@
+[
+  {
+    "label": "Conheça o V3ndor",
+    "href": "https://vendor.inf.br"
+  },
+  {
+    "label": "Consulte no manual a nova tela da Agenda",
+    "href": "https://docs.teorema.inf.br/doc/d9cddd26-5b6f-11f1-8f8c-0242ac1a0002"
+  },
+  {
+    "label": "Baixar apresentação em PDF",
+    "href": "../../../../public/solucoes/crm/apresentacao.pdf",
+    "download": "Apresentacao_V3ndor_CRM_ATUALIZADA.pdf"
+  },
+  {
+    "label": "Visitar V3ndor",
+    "href": "https://vendor.inf.br"
+  },
+  {
+    "label": "Ler o blog",
+    "href": "https://teorema.inf.br/blog/teste-1/"
+  },
+  {
+    "label": "Consultar manual atualizado",
+    "href": "https://docs.teorema.inf.br/doc/d9cddd26-5b6f-11f1-8f8c-0242ac1a0002"
+  }
+]

@@ -22,6 +22,7 @@ export function AppScreens({ content, tone }: { content: ScreensSection; tone: S
   const [edges, setEdges] = useState({ start: true, end: true });
   const track = useRef<HTMLDivElement>(null);
   const dark = tone === "navy";
+  const windowed = content.frame === "window";
 
   const measure = useCallback(() => {
     const el = track.current;
@@ -65,23 +66,37 @@ export function AppScreens({ content, tone }: { content: ScreensSection; tone: S
         >
           <ul className="mx-auto flex w-max gap-5 px-1 pb-2 pt-3">
             {content.items.map((item, i) => (
-              <li key={item.title} className="w-52 shrink-0 snap-start text-center sm:w-60">
+              <li
+                key={item.title}
+                className={cn("shrink-0 snap-start text-center", windowed ? "w-64 sm:w-72" : "w-52 sm:w-60")}
+              >
                 <button
                   type="button"
                   onClick={() => setOpen(i)}
                   aria-label={`${APP_UI.enlarge}: ${item.title}`}
-                  className="mx-auto block w-full max-w-56 transition hover:-translate-y-1"
+                  className={cn("mx-auto block w-full transition hover:-translate-y-1", !windowed && "max-w-56")}
                 >
-                  <PhoneFrame>
+                  {windowed ? (
                     <Image
                       src={item.image.src}
                       alt={item.image.alt}
                       width={item.image.width}
                       height={item.image.height}
-                      sizes="224px"
-                      className="h-auto w-full"
+                      sizes="288px"
+                      className="h-auto w-full rounded-lg border border-gray-200 bg-white shadow-card"
                     />
-                  </PhoneFrame>
+                  ) : (
+                    <PhoneFrame>
+                      <Image
+                        src={item.image.src}
+                        alt={item.image.alt}
+                        width={item.image.width}
+                        height={item.image.height}
+                        sizes="224px"
+                        className="h-auto w-full"
+                      />
+                    </PhoneFrame>
+                  )}
                 </button>
                 <h3 className={cn("mt-5 font-heading text-h4 font-bold", dark ? "text-white" : "text-ink")}>
                   {item.title}

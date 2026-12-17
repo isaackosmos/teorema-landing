@@ -1,0 +1,42 @@
+[
+  {
+    "label": "Acesse o app",
+    "href": "https://app.vendor.inf.br"
+  },
+  {
+    "label": "Acessar portal",
+    "href": "https://contabil.vendor.inf.br/login"
+  },
+  {
+    "label": "Acesse o Portal do Contador",
+    "href": "https://contabil.vendor.inf.br/login"
+  },
+  {
+    "label": "Acesse o app V3ndor",
+    "href": "https://app.vendor.inf.br"
+  },
+  {
+    "label": "Consultar manual técnico",
+    "href": "https://docs.teorema.inf.br/doc/01a15403-72cf-722d-9ed4-8c67c88491d8"
+  },
+  {
+    "label": "Ler o blog oficial",
+    "href": "https://teorema.inf.br/blog/portal-do-contador-v3ndor-simplifica-a-rotina-fiscal-de-empresas-e-contadores/"
+  },
+  {
+    "label": "Acesse o app V3ndor Praxis — app.vendor.inf.br",
+    "href": "https://app.vendor.inf.br"
+  },
+  {
+    "label": "Acessar o portal",
+    "href": "https://contabil.vendor.inf.br/login"
+  },
+  {
+    "label": "Conhecer o V3ndor Praxis",
+    "href": "https://vendor.inf.br"
+  },
+  {
+    "label": "Falar com a Teorema",
+    "href": "https://teorema.inf.br"
+  }
+]
